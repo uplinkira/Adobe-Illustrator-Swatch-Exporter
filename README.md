@@ -5,7 +5,7 @@ A toolset of Adobe Illustrator scripts for efficient brand swatch data export an
 
 ---
 
-## 🛠️ Scripts Description / 脚本说明
+## 🛠️ Scripts Description
 
 ### 1. `adobeAiSwatchExport.jsx` (For Designers & Developers)
 
@@ -41,7 +41,7 @@ A toolset of Adobe Illustrator scripts for efficient brand swatch data export an
 
 ---
 
-## 🚀 Workflow / 工作流程
+## 🚀 Workflow
 
 1.  **Export:** Run `adobeAiSwatchExport.jsx` in Illustrator to generate the initial `SwatchValue.csv`.
 2.  **Edit:** Modify the HEX values directly in the CSV file.
@@ -50,7 +50,7 @@ A toolset of Adobe Illustrator scripts for efficient brand swatch data export an
 
 ---
 
-## ⚙️ Data Requirements / 数据格式要求
+## ⚙️ Data Requirements
 
 | Component | Requirement |
 | :--- | :--- |
@@ -59,14 +59,14 @@ A toolset of Adobe Illustrator scripts for efficient brand swatch data export an
 
 ---
 
-## ⚠️ Notes / 注意事项
+## ⚠️ Notes
 
 * **Backup:** Always backup the CSV file before making manual changes.
 * **Active AI:** Keep Adobe Illustrator open while running the export script.
 
 ---
 
-## 💡 Future Improvements / 待优化项目
+## 💡 Future Improvements
 
 * Add RGB to CMYK conversion.
 * Support batch processing of multiple AI files.
@@ -76,7 +76,7 @@ A toolset of Adobe Illustrator scripts for efficient brand swatch data export an
 
 ---
 
-## 💬 Technical Support / 技术支持
+## 💬 Technical Support
 
 For issues or suggestions, please submit an Issue or contact technical support.
 
